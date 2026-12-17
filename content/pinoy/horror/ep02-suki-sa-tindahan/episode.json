@@ -1,0 +1,511 @@
+{
+  "id": "ep02-suki-sa-tindahan",
+  "title": "Ang Suki sa Alas-Tres (Cinematography + Horror SFX/BGM Demo)",
+  "language": "pinoy",
+  "genre": "horror",
+  "fps": 30,
+  "voice": "fil-PH-AngeloNeural",
+  "voiceRate": "-5%",
+  "audioFile": "audio/ep02-suki-sa-tindahan.mp3",
+  "bgmFile": "horror-drone",
+  "bgmVolume": 0.18,
+  "characters": {
+    "nena": {
+      "name": "Aling Nena",
+      "skinColor": "#E5B488",
+      "hairStyle": "bun",
+      "hairColor": "#1E1B2E",
+      "shirtColor": "#F472B6",
+      "outfit": "floral"
+    },
+    "suki": {
+      "name": "Ang Suki",
+      "skinColor": "#CBD5E1",
+      "hairStyle": "neat",
+      "hairColor": "#1E1B2E",
+      "shirtColor": "#475569",
+      "outfit": "polo",
+      "accentColor": "#334155"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook-rain-store",
+      "durationSec": 5.64,
+      "narration": "Paano kung ang suki mo sa tindahan ay matagal nang patay?",
+      "background": "sari-sari-store",
+      "storeName": "ALING NENA STORE",
+      "weather": "rain",
+      "lightning": true,
+      "camera": "static",
+      "shotCuts": [
+        {
+          "startRatio": 0.0,
+          "shot": "wide",
+          "drift": "push-in"
+        },
+        {
+          "startRatio": 0.55,
+          "shot": "extreme-closeup",
+          "focusActor": "suki",
+          "drift": "push-in"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "thunder-boom",
+          "delaySec": 0.45,
+          "volume": 0.52
+        },
+        {
+          "file": "gasp-sting",
+          "delaySec": 2.35,
+          "volume": 0.36
+        }
+      ],
+      "actors": [
+        {
+          "characterId": "nena",
+          "position": "left",
+          "expression": "scared",
+          "pose": "idle",
+          "speaking": false,
+          "sweat": true
+        },
+        {
+          "characterId": "suki",
+          "position": "right",
+          "expression": "ghost",
+          "pose": "hold-candle",
+          "speaking": false
+        }
+      ]
+    },
+    {
+      "id": "clock-3am",
+      "durationSec": 7.86,
+      "narration": "Tuwing alas-tres ng madaling araw, may lalaking kumakatok para bumili ng isang puting kandila.",
+      "background": "clock-3am",
+      "camera": "zoom-in",
+      "shot": "insert",
+      "ambientSfx": "clock-tick",
+      "ambientVolume": 0.28,
+      "sfx": [
+        {
+          "file": "door-knock",
+          "delaySec": 2.2,
+          "volume": 0.54
+        }
+      ]
+    },
+    {
+      "id": "cctv-reveal",
+      "durationSec": 11.1,
+      "narration": "Kinabukasan, pinanood niya ang CCTV. Nanlamig ang buong katawan niya — wala siyang kausap sa labas.",
+      "background": "sari-sari-store",
+      "storeName": "ALING NENA STORE",
+      "weather": "rain",
+      "cctvOverlay": {
+        "cameraLabel": "CAM 02  TINDAHAN",
+        "startHour": 3,
+        "startMin": 1,
+        "startSec": 12
+      },
+      "camera": "static",
+      "shotCuts": [
+        {
+          "startRatio": 0.0,
+          "shot": "wide",
+          "drift": "push-in"
+        },
+        {
+          "startRatio": 0.52,
+          "shot": "closeup",
+          "focusActor": "nena",
+          "drift": "push-in"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "heartbeat",
+          "delaySec": 1.4,
+          "volume": 0.42,
+          "loop": true
+        },
+        {
+          "file": "boom-impact",
+          "delaySec": 4.05,
+          "volume": 0.5
+        }
+      ],
+      "actors": [
+        {
+          "characterId": "nena",
+          "position": "center",
+          "expression": "shocked",
+          "pose": "hold-candle",
+          "speaking": false
+        }
+      ]
+    },
+    {
+      "id": "bedroom-whisper",
+      "durationSec": 15.81,
+      "narration": "Kinagabihan, hindi na siya kumatok sa tindahan. Sa loob na ng kwarto may bumulong: Pabili po ulit.",
+      "background": "bedroom-candle",
+      "camera": "static",
+      "shotCuts": [
+        {
+          "startRatio": 0.0,
+          "shot": "over-shoulder",
+          "focusActor": "nena",
+          "drift": "push-in"
+        },
+        {
+          "startRatio": 0.45,
+          "shot": "closeup",
+          "focusActor": "nena",
+          "drift": "push-in"
+        },
+        {
+          "startRatio": 0.7,
+          "shot": "extreme-closeup",
+          "focusActor": "suki",
+          "drift": "push-in"
+        }
+      ],
+      "ambientSfx": "heartbeat",
+      "ambientVolume": 0.28,
+      "sfx": [
+        {
+          "file": "gasp-sting",
+          "delaySec": 5.4,
+          "volume": 0.45
+        },
+        {
+          "file": "boom-impact",
+          "delaySec": 5.5,
+          "volume": 0.52
+        }
+      ],
+      "actors": [
+        {
+          "characterId": "nena",
+          "position": "left",
+          "expression": "nervous",
+          "pose": "idle",
+          "speaking": false,
+          "sweat": true
+        },
+        {
+          "characterId": "suki",
+          "position": "right",
+          "expression": "ghost",
+          "pose": "idle",
+          "speaking": true,
+          "dialogueText": "Pabili po ulit.",
+          "dialogueStartRatio": 0.72,
+          "dialogueEndRatio": 0.96,
+          "scale": 1.15
+        }
+      ]
+    }
+  ],
+  "captions": [
+    {
+      "text": "Paano",
+      "startSec": 0.2,
+      "endSec": 0.52
+    },
+    {
+      "text": "kung",
+      "startSec": 0.52,
+      "endSec": 0.68
+    },
+    {
+      "text": "ang",
+      "startSec": 0.68,
+      "endSec": 0.86
+    },
+    {
+      "text": "suki",
+      "startSec": 0.86,
+      "endSec": 1.12
+    },
+    {
+      "text": "mo",
+      "startSec": 1.12,
+      "endSec": 1.26
+    },
+    {
+      "text": "sa",
+      "startSec": 1.26,
+      "endSec": 1.38
+    },
+    {
+      "text": "tindahan",
+      "startSec": 1.38,
+      "endSec": 1.82
+    },
+    {
+      "text": "ay",
+      "startSec": 1.82,
+      "endSec": 2.06
+    },
+    {
+      "text": "matagal",
+      "startSec": 2.06,
+      "endSec": 2.48
+    },
+    {
+      "text": "ng",
+      "startSec": 2.48,
+      "endSec": 2.62
+    },
+    {
+      "text": "patay?",
+      "startSec": 2.62,
+      "endSec": 3.18
+    },
+    {
+      "text": "Tuwing",
+      "startSec": 4.48,
+      "endSec": 4.74
+    },
+    {
+      "text": "alas",
+      "startSec": 4.74,
+      "endSec": 5.08
+    },
+    {
+      "text": "tres",
+      "startSec": 5.08,
+      "endSec": 5.22
+    },
+    {
+      "text": "ng",
+      "startSec": 5.22,
+      "endSec": 5.4
+    },
+    {
+      "text": "madaling",
+      "startSec": 5.4,
+      "endSec": 5.76
+    },
+    {
+      "text": "araw,",
+      "startSec": 5.76,
+      "endSec": 6.38
+    },
+    {
+      "text": "may",
+      "startSec": 6.38,
+      "endSec": 6.46
+    },
+    {
+      "text": "lalaking",
+      "startSec": 6.46,
+      "endSec": 6.9
+    },
+    {
+      "text": "kumakatok",
+      "startSec": 6.9,
+      "endSec": 7.48
+    },
+    {
+      "text": "para",
+      "startSec": 7.48,
+      "endSec": 7.72
+    },
+    {
+      "text": "bumili",
+      "startSec": 7.72,
+      "endSec": 8.12
+    },
+    {
+      "text": "ng",
+      "startSec": 8.12,
+      "endSec": 8.28
+    },
+    {
+      "text": "isang",
+      "startSec": 8.28,
+      "endSec": 8.6
+    },
+    {
+      "text": "puting",
+      "startSec": 8.6,
+      "endSec": 8.92
+    },
+    {
+      "text": "kandila.",
+      "startSec": 8.92,
+      "endSec": 9.74
+    },
+    {
+      "text": "Kinabukasan,",
+      "startSec": 10.88,
+      "endSec": 11.86
+    },
+    {
+      "text": "pinanood",
+      "startSec": 11.86,
+      "endSec": 12.24
+    },
+    {
+      "text": "niya",
+      "startSec": 12.24,
+      "endSec": 12.42
+    },
+    {
+      "text": "ang",
+      "startSec": 12.42,
+      "endSec": 12.56
+    },
+    {
+      "text": "sise.",
+      "startSec": 12.56,
+      "endSec": 13.18
+    },
+    {
+      "text": "Nanlamig",
+      "startSec": 14.08,
+      "endSec": 14.54
+    },
+    {
+      "text": "ang",
+      "startSec": 14.54,
+      "endSec": 14.68
+    },
+    {
+      "text": "buong",
+      "startSec": 14.68,
+      "endSec": 14.9
+    },
+    {
+      "text": "katawan",
+      "startSec": 14.9,
+      "endSec": 15.3
+    },
+    {
+      "text": "niya,",
+      "startSec": 15.3,
+      "endSec": 15.72
+    },
+    {
+      "text": "wala",
+      "startSec": 15.72,
+      "endSec": 15.9
+    },
+    {
+      "text": "siyang",
+      "startSec": 15.9,
+      "endSec": 16.1
+    },
+    {
+      "text": "kausap",
+      "startSec": 16.1,
+      "endSec": 16.56
+    },
+    {
+      "text": "sa",
+      "startSec": 16.56,
+      "endSec": 16.7
+    },
+    {
+      "text": "labas.",
+      "startSec": 16.7,
+      "endSec": 17.34
+    },
+    {
+      "text": "Kinagabihan,",
+      "startSec": 18.68,
+      "endSec": 19.7
+    },
+    {
+      "text": "hindi",
+      "startSec": 19.7,
+      "endSec": 19.8
+    },
+    {
+      "text": "na",
+      "startSec": 19.8,
+      "endSec": 19.96
+    },
+    {
+      "text": "siya",
+      "startSec": 19.96,
+      "endSec": 20.12
+    },
+    {
+      "text": "kumatok",
+      "startSec": 20.12,
+      "endSec": 20.5
+    },
+    {
+      "text": "sa",
+      "startSec": 20.5,
+      "endSec": 20.62
+    },
+    {
+      "text": "tindahan.",
+      "startSec": 20.62,
+      "endSec": 21.12
+    },
+    {
+      "text": "Sa",
+      "startSec": 22.24,
+      "endSec": 22.44
+    },
+    {
+      "text": "loob",
+      "startSec": 22.44,
+      "endSec": 22.64
+    },
+    {
+      "text": "na",
+      "startSec": 22.64,
+      "endSec": 22.76
+    },
+    {
+      "text": "ng",
+      "startSec": 22.76,
+      "endSec": 22.9
+    },
+    {
+      "text": "kwarto",
+      "startSec": 22.9,
+      "endSec": 23.28
+    },
+    {
+      "text": "may",
+      "startSec": 23.28,
+      "endSec": 23.46
+    },
+    {
+      "text": "bumulo,",
+      "startSec": 23.46,
+      "endSec": 24.22
+    },
+    {
+      "text": "pabili",
+      "startSec": 24.22,
+      "endSec": 24.52
+    },
+    {
+      "text": "po",
+      "startSec": 24.52,
+      "endSec": 24.72
+    },
+    {
+      "text": "ulit.",
+      "startSec": 24.72,
+      "endSec": 25.24
+    },
+    {
+      "text": "Eh?",
+      "startSec": 26.02,
+      "endSec": 26.8
+    }
+  ]
+}

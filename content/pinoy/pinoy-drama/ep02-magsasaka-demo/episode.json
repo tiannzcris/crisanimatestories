@@ -1,0 +1,564 @@
+{
+  "id": "ep02-magsasaka-demo",
+  "title": "Ang Magsasaka at ang Palayan (Cinematography + SFX/BGM Demo)",
+  "language": "pinoy",
+  "genre": "pinoy-drama",
+  "fps": 30,
+  "voice": "fil-PH-AngeloNeural",
+  "voiceRate": "+2%",
+  "audioFile": "audio/ep02-magsasaka-demo.mp3",
+  "bgmFile": "drama-warm",
+  "bgmVolume": 0.14,
+  "characters": {
+    "ussop": {
+      "name": "Mang Ussop",
+      "skinColor": "#F8FAFC",
+      "hairStyle": "elder",
+      "hairColor": "#94A3B8",
+      "shirtColor": "#F8FAFC",
+      "outfit": "farmer-vest",
+      "hat": "straw-hat",
+      "hatColor": "#EAB308",
+      "hasWrinkles": true
+    },
+    "precy": {
+      "name": "Aling Precy",
+      "skinColor": "#F8FAFC",
+      "hairStyle": "bun-hairpin",
+      "hairColor": "#111111",
+      "shirtColor": "#E11D48",
+      "outfit": "floral"
+    },
+    "berto": {
+      "name": "Mang Berto",
+      "skinColor": "#F8FAFC",
+      "hairStyle": "neat",
+      "hairColor": "#111111",
+      "shirtColor": "#1D4ED8",
+      "accentColor": "#2563EB",
+      "outfit": "polo",
+      "hat": "salakot",
+      "hatColor": "#92400E",
+      "hasMustache": true
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene-01-narrator-acting",
+      "durationSec": 5.49,
+      "narration": "Dalawang daang itik ang pinakawalan ni Mang Ussop sa gitna ng bagong tanim niyang palay.",
+      "background": "rice-field",
+      "ducksCount": 10,
+      "foregroundGrass": true,
+      "camera": "zoom-in",
+      "shotCuts": [
+        {
+          "startRatio": 0.0,
+          "shot": "wide",
+          "drift": "push-in"
+        },
+        {
+          "startRatio": 0.52,
+          "shot": "low-angle",
+          "focusActor": "ussop",
+          "drift": "push-in"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "duck-quack",
+          "delaySec": 0.45,
+          "volume": 0.32
+        },
+        {
+          "file": "whoosh",
+          "delaySec": 2.8,
+          "volume": 0.24
+        }
+      ],
+      "actors": [
+        {
+          "characterId": "ussop",
+          "position": "center",
+          "expression": "neutral",
+          "pose": "idle",
+          "speaking": false
+        }
+      ]
+    },
+    {
+      "id": "scene-02-precy-live-dialogue",
+      "durationSec": 5.27,
+      "narration": "Mga ka-barangay! May parada ng itik si Mang Ussop sa palayan!",
+      "background": "sari-sari-store",
+      "storeName": "PRECY STORE",
+      "foregroundGrass": true,
+      "camera": "static",
+      "shotCuts": [
+        {
+          "startRatio": 0.0,
+          "shot": "over-shoulder",
+          "focusActor": "precy",
+          "drift": "push-in"
+        },
+        {
+          "startRatio": 0.48,
+          "shot": "closeup",
+          "focusActor": "precy",
+          "drift": "push-in"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "pop",
+          "delaySec": 0.15,
+          "volume": 0.34
+        },
+        {
+          "file": "ping",
+          "delaySec": 1.6,
+          "volume": 0.26
+        },
+        {
+          "file": "ping",
+          "delaySec": 3.1,
+          "volume": 0.26
+        }
+      ],
+      "actors": [
+        {
+          "characterId": "precy",
+          "position": "center",
+          "expression": "happy",
+          "pose": "hold-phone",
+          "speaking": true,
+          "dialogueText": "Mga ka-barangay! May parada ng itik si Mang Ussop sa palayan!",
+          "dialogueStartRatio": 0.04,
+          "dialogueEndRatio": 0.92
+        }
+      ],
+      "fbLiveOverlay": {
+        "viewersStart": 18,
+        "viewersEnd": 480,
+        "viewerLabel": "nanonood",
+        "comments": [
+          "HAHAHA parada daw!",
+          "Ussop Duck Resort HAHA",
+          "Hala bakit nakapila?!"
+        ]
+      }
+    },
+    {
+      "id": "scene-03-berto-shouts",
+      "durationSec": 7.14,
+      "narration": "Ussop! Palayan yan, hindi swimming pool! Sigaw ni Mang Berto sa harap ng karatula.",
+      "background": "rice-field",
+      "foregroundGrass": true,
+      "camera": "static",
+      "shotCuts": [
+        {
+          "startRatio": 0.0,
+          "shot": "closeup",
+          "focusActor": "berto",
+          "drift": "push-in"
+        },
+        {
+          "startRatio": 0.56,
+          "shot": "closeup",
+          "focusActor": "ussop",
+          "drift": "push-in"
+        },
+        {
+          "startRatio": 0.78,
+          "shot": "wide",
+          "drift": "pull-out"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "whoosh",
+          "delaySec": 0.0,
+          "volume": 0.28
+        },
+        {
+          "file": "boom-impact",
+          "delaySec": 0.22,
+          "volume": 0.32
+        },
+        {
+          "file": "pop",
+          "delaySec": 4.0,
+          "volume": 0.26
+        }
+      ],
+      "signboardOverlay": {
+        "title": "USSOP",
+        "subtitle": "DUCK RESORT"
+      },
+      "actors": [
+        {
+          "characterId": "berto",
+          "position": "left",
+          "expression": "angry",
+          "pose": "point",
+          "speaking": true,
+          "dialogueText": "Ussop! Palayan yan, hindi swimming pool!",
+          "dialogueStartRatio": 0.04,
+          "dialogueEndRatio": 0.56,
+          "reactionMark": "!"
+        },
+        {
+          "characterId": "ussop",
+          "position": "right",
+          "expression": "happy",
+          "pose": "idle",
+          "speaking": false
+        }
+      ]
+    },
+    {
+      "id": "scene-04-golden-harvest",
+      "durationSec": 7.81,
+      "narration": "Pero pagdating ng anihan, walang nagawa si Mang Berto. Ang dating pinagtatawanan, siya ang pinakamaraming naani.",
+      "background": "rice-field-harvest",
+      "weather": "sunset",
+      "foregroundGrass": true,
+      "camera": "zoom-out",
+      "shotCuts": [
+        {
+          "startRatio": 0.0,
+          "shot": "wide",
+          "drift": "pull-out"
+        },
+        {
+          "startRatio": 0.42,
+          "shot": "closeup",
+          "focusActor": "berto",
+          "drift": "push-in"
+        },
+        {
+          "startRatio": 0.72,
+          "shot": "medium",
+          "focusActor": "ussop",
+          "drift": "push-in"
+        }
+      ],
+      "sfx": [
+        {
+          "file": "whoosh",
+          "delaySec": 0.0,
+          "volume": 0.26
+        },
+        {
+          "file": "duck-quack",
+          "delaySec": 5.4,
+          "volume": 0.25
+        }
+      ],
+      "actors": [
+        {
+          "characterId": "ussop",
+          "position": "left",
+          "expression": "happy",
+          "pose": "wave",
+          "speaking": false
+        },
+        {
+          "characterId": "berto",
+          "position": "right",
+          "expression": "nervous",
+          "pose": "idle",
+          "speaking": false,
+          "sweat": true
+        }
+      ]
+    }
+  ],
+  "captions": [
+    {
+      "text": "Dalawang",
+      "startSec": 0.22,
+      "endSec": 0.54
+    },
+    {
+      "text": "daang",
+      "startSec": 0.54,
+      "endSec": 0.74
+    },
+    {
+      "text": "itik",
+      "startSec": 0.74,
+      "endSec": 1.04
+    },
+    {
+      "text": "ang",
+      "startSec": 1.04,
+      "endSec": 1.16
+    },
+    {
+      "text": "pinakawalan",
+      "startSec": 1.16,
+      "endSec": 1.74
+    },
+    {
+      "text": "ni",
+      "startSec": 1.74,
+      "endSec": 1.9
+    },
+    {
+      "text": "Mang",
+      "startSec": 1.9,
+      "endSec": 2.02
+    },
+    {
+      "text": "Usop",
+      "startSec": 2.02,
+      "endSec": 2.38
+    },
+    {
+      "text": "sa",
+      "startSec": 2.38,
+      "endSec": 2.62
+    },
+    {
+      "text": "gitna",
+      "startSec": 2.62,
+      "endSec": 2.88
+    },
+    {
+      "text": "ng",
+      "startSec": 2.88,
+      "endSec": 3.04
+    },
+    {
+      "text": "bagong",
+      "startSec": 3.04,
+      "endSec": 3.36
+    },
+    {
+      "text": "tanim",
+      "startSec": 3.36,
+      "endSec": 3.7
+    },
+    {
+      "text": "niyang",
+      "startSec": 3.7,
+      "endSec": 3.86
+    },
+    {
+      "text": "palay.",
+      "startSec": 3.86,
+      "endSec": 4.72
+    },
+    {
+      "text": "Mga",
+      "startSec": 5.68,
+      "endSec": 5.86
+    },
+    {
+      "text": "kabaranggay,",
+      "startSec": 5.86,
+      "endSec": 7.38
+    },
+    {
+      "text": "may",
+      "startSec": 7.38,
+      "endSec": 7.52
+    },
+    {
+      "text": "parada",
+      "startSec": 7.52,
+      "endSec": 7.88
+    },
+    {
+      "text": "ng",
+      "startSec": 7.88,
+      "endSec": 8.02
+    },
+    {
+      "text": "itik",
+      "startSec": 8.02,
+      "endSec": 8.3
+    },
+    {
+      "text": "si",
+      "startSec": 8.3,
+      "endSec": 8.44
+    },
+    {
+      "text": "Mang",
+      "startSec": 8.44,
+      "endSec": 8.56
+    },
+    {
+      "text": "Usop",
+      "startSec": 8.56,
+      "endSec": 8.9
+    },
+    {
+      "text": "sa",
+      "startSec": 8.9,
+      "endSec": 9.04
+    },
+    {
+      "text": "palayan.",
+      "startSec": 9.04,
+      "endSec": 9.72
+    },
+    {
+      "text": "Usop!",
+      "startSec": 10.96,
+      "endSec": 11.76
+    },
+    {
+      "text": "Palayan",
+      "startSec": 12.2,
+      "endSec": 12.62
+    },
+    {
+      "text": "yan,",
+      "startSec": 12.62,
+      "endSec": 13.04
+    },
+    {
+      "text": "hindi",
+      "startSec": 13.04,
+      "endSec": 13.16
+    },
+    {
+      "text": "swimming",
+      "startSec": 13.16,
+      "endSec": 13.44
+    },
+    {
+      "text": "pool.",
+      "startSec": 13.44,
+      "endSec": 13.96
+    },
+    {
+      "text": "Sigaw",
+      "startSec": 14.8,
+      "endSec": 15.08
+    },
+    {
+      "text": "ni",
+      "startSec": 15.08,
+      "endSec": 15.22
+    },
+    {
+      "text": "Mang",
+      "startSec": 15.22,
+      "endSec": 15.34
+    },
+    {
+      "text": "Berto",
+      "startSec": 15.34,
+      "endSec": 15.62
+    },
+    {
+      "text": "sa",
+      "startSec": 15.62,
+      "endSec": 15.86
+    },
+    {
+      "text": "harap",
+      "startSec": 15.86,
+      "endSec": 16.04
+    },
+    {
+      "text": "ng",
+      "startSec": 16.04,
+      "endSec": 16.18
+    },
+    {
+      "text": "karatula.",
+      "startSec": 16.18,
+      "endSec": 16.82
+    },
+    {
+      "text": "Pero",
+      "startSec": 18.14,
+      "endSec": 18.32
+    },
+    {
+      "text": "pagdating",
+      "startSec": 18.32,
+      "endSec": 18.7
+    },
+    {
+      "text": "ng",
+      "startSec": 18.7,
+      "endSec": 18.86
+    },
+    {
+      "text": "anihan,",
+      "startSec": 18.86,
+      "endSec": 19.48
+    },
+    {
+      "text": "walang",
+      "startSec": 19.48,
+      "endSec": 19.64
+    },
+    {
+      "text": "nagawa",
+      "startSec": 19.64,
+      "endSec": 19.96
+    },
+    {
+      "text": "si",
+      "startSec": 19.96,
+      "endSec": 20.14
+    },
+    {
+      "text": "Mang",
+      "startSec": 20.14,
+      "endSec": 20.26
+    },
+    {
+      "text": "Berto.",
+      "startSec": 20.26,
+      "endSec": 21.04
+    },
+    {
+      "text": "Ang",
+      "startSec": 21.64,
+      "endSec": 21.78
+    },
+    {
+      "text": "dating",
+      "startSec": 21.78,
+      "endSec": 22.0
+    },
+    {
+      "text": "pinagtatawanan,",
+      "startSec": 22.0,
+      "endSec": 23.1
+    },
+    {
+      "text": "siya",
+      "startSec": 23.1,
+      "endSec": 23.22
+    },
+    {
+      "text": "ang",
+      "startSec": 23.22,
+      "endSec": 23.34
+    },
+    {
+      "text": "pinakamaraming",
+      "startSec": 23.34,
+      "endSec": 24.08
+    },
+    {
+      "text": "na",
+      "startSec": 24.08,
+      "endSec": 24.24
+    },
+    {
+      "text": "ani.",
+      "startSec": 24.24,
+      "endSec": 24.98
+    }
+  ]
+}

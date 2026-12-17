@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+.venv/
+pipeline/.venv/
+__pycache__/
+*.pyc
+
+# Environment & Secrets (NEVER commit API keys!)
+.env
+.env.*
+!.env.example
+
+# Personal Voice Samples & Trained RVC Models (keep private on PC + Google Drive!)
+voice-samples/raw_voice/
+voice-samples/clean/
+voice-samples/model/
+*.pth
+*.index
+*.m4a
+
+# Rendered Outputs & Temp Media
+output/
+references/
+*.mp4
+*.mov
+*.wav
+*.mp3
+!assets/music/.gitkeep
+!assets/sfx/.gitkeep
+tmp/
+.remotion/
+dist/
+build/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/*.log

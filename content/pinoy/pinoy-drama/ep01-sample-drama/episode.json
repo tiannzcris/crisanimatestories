@@ -1,0 +1,101 @@
+{
+  "id": "ep01-sample-drama",
+  "title": "Dalawang Mensahe (Pinoy Drama Pilot)",
+  "language": "pinoy",
+  "genre": "pinoy-drama",
+  "fps": 30,
+  "voice": "fil-PH-AngeloNeural",
+  "voiceRate": "+0%",
+  "audioFile": "audio/ep01-sample-drama.mp3",
+  "characters": {
+    "miguel": {
+      "name": "Miguel",
+      "skinColor": "#C68B59",
+      "hairStyle": "tuft",
+      "hairColor": "#1C1410",
+      "shirtColor": "#64748B",
+      "accentColor": "#CBD5E1"
+    },
+    "mama": {
+      "name": "Nanay Linda",
+      "skinColor": "#B97D4B",
+      "hairStyle": "bun",
+      "hairColor": "#27272A",
+      "shirtColor": "#FCA5A5",
+      "apronText": "NANAY"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook-viral",
+      "durationSec": 5.09,
+      "narration": "Isang mensahe lang ang hindi ko nasagot kay Mama... hanggang sa naging huli na ang lahat.",
+      "background": "bedroom-night",
+      "camera": "zoom-in",
+      "phoneOverlay": {
+        "type": "messenger",
+        "contactName": "Mama ❤️",
+        "messages": [
+          {
+            "sender": "them",
+            "text": "Nak, kumain ka na ba? May pabaon akong ulam."
+          },
+          {
+            "sender": "them",
+            "text": "Ingat ka lagi diyan sa Maynila ha."
+          }
+        ],
+        "showTyping": true
+      }
+    },
+    {
+      "id": "scene-busy",
+      "durationSec": 5.62,
+      "narration": "Lagi kong sinasabi na busy ako sa trabaho. Bukas na lang ako magre-reply.",
+      "background": "bedroom-night",
+      "camera": "pan-right",
+      "actors": [
+        {
+          "characterId": "miguel",
+          "position": "center",
+          "expression": "sad",
+          "pose": "hold-phone",
+          "speaking": true
+        }
+      ]
+    },
+    {
+      "id": "scene-twist-call",
+      "durationSec": 6.12,
+      "narration": "Hanggang isang madaling araw, may tumawag galing sa probinsya. Nanginginig ang kamay ko.",
+      "background": "night-street",
+      "camera": "shake",
+      "phoneOverlay": {
+        "type": "incoming-call",
+        "contactName": "Mama ❤️"
+      }
+    },
+    {
+      "id": "scene-payoff",
+      "durationSec": 5.26,
+      "narration": "Kaya habang may oras pa, replyan mo na ang taong laging naghihintay ng kamusta mo.",
+      "background": "church-plaza",
+      "camera": "zoom-out",
+      "actors": [
+        {
+          "characterId": "mama",
+          "position": "left",
+          "expression": "happy",
+          "pose": "wave"
+        },
+        {
+          "characterId": "miguel",
+          "position": "right",
+          "expression": "crying",
+          "pose": "idle",
+          "speaking": true
+        }
+      ]
+    }
+  ]
+}

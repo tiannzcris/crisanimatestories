@@ -1,0 +1,66 @@
+{
+  "id": "ep01-point-nemo-en",
+  "title": "Why Astronauts Are Closer Than Humans Here (Zack-Style English Pilot)",
+  "language": "english",
+  "genre": "zack-explainers",
+  "fps": 30,
+  "voice": "en-US-AndrewNeural",
+  "voiceRate": "+6%",
+  "audioFile": "audio/ep01-point-nemo-en.mp3",
+  "characters": {},
+  "scenes": [
+    {
+      "id": "hook-nemo",
+      "durationSec": 4.15,
+      "narration": "If you get stranded at Point Nemo, the closest humans to you aren't on Earth.",
+      "background": "ocean-map",
+      "camera": "zoom-in",
+      "mapOverlay": {
+        "locationName": "POINT NEMO",
+        "iconType": "boat",
+        "subtitleTag": "Most Remote Spot on Earth"
+      }
+    },
+    {
+      "id": "iss-distance",
+      "durationSec": 7.58,
+      "narration": "The nearest island is 2,688 kilometers away. The Space Station? Only 400 kilometers straight up.",
+      "background": "ocean-map",
+      "camera": "pan-right",
+      "mapOverlay": {
+        "locationName": "400 KM UP",
+        "distanceLabel": "vs 2,688 km to land",
+        "iconType": "iss"
+      }
+    },
+    {
+      "id": "spacecraft-cemetery",
+      "durationSec": 8.35,
+      "narration": "Because nobody lives nearby, space agencies intentionally crash retired spacecraft right here — over 260 since 1971.",
+      "background": "ocean-map",
+      "camera": "zoom-out",
+      "mapOverlay": {
+        "locationName": "SPACECRAFT CEMETERY",
+        "counterStart": 120,
+        "counterEnd": 260,
+        "counterSuffix": "+",
+        "dangerZone": true,
+        "impacts": true,
+        "iconType": "pin"
+      }
+    },
+    {
+      "id": "outro-question",
+      "durationSec": 5.88,
+      "narration": "And around 2030, even the International Space Station will be buried here. Would you ever sail across it?",
+      "background": "ocean-map",
+      "camera": "zoom-in",
+      "mapOverlay": {
+        "locationName": "2030 — ISS DEORBIT",
+        "iconType": "iss",
+        "dangerZone": true,
+        "subtitleTag": "Would you go here?"
+      }
+    }
+  ]
+}

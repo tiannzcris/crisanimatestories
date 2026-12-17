@@ -1,0 +1,102 @@
+{
+  "id": "ep01-huling-biyahe",
+  "title": "Ang Huling Pasahero sa Alas-Tres (Pinoy Horror Pilot)",
+  "language": "pinoy",
+  "genre": "horror",
+  "fps": 30,
+  "voice": "fil-PH-AngeloNeural",
+  "voiceRate": "-6%",
+  "audioFile": "audio/ep01-huling-biyahe.mp3",
+  "characters": {
+    "carlo": {
+      "name": "Carlo",
+      "skinColor": "#C68B59",
+      "hairStyle": "tuft",
+      "hairColor": "#171717",
+      "shirtColor": "#334155",
+      "accentColor": "#94A3B8"
+    },
+    "stranger": {
+      "name": "Ang Pasahero",
+      "skinColor": "#94A3B8",
+      "hairStyle": "long",
+      "hairColor": "#020617",
+      "shirtColor": "#E2E8F0"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook-3am",
+      "durationSec": 7.37,
+      "narration": "Alas-tres ng madaling araw nang sumakay ang huling pasahero sa jeep ko... pero walang lumabas na hangin sa hininga niya.",
+      "background": "dark-forest",
+      "camera": "zoom-in",
+      "actors": [
+        {
+          "characterId": "carlo",
+          "position": "center",
+          "expression": "scared",
+          "pose": "idle",
+          "speaking": false,
+          "sweat": true,
+          "reactionMark": "!"
+        }
+      ],
+      "kineticOverlay": {
+        "popText": "ALAS-TRES NG UMAGA",
+        "popColor": "#EF4444"
+      }
+    },
+    {
+      "id": "sign-message",
+      "durationSec": 7.06,
+      "narration": "Biglang nag-vibrate ang cellphone ko. Text galing sa barkada kong konduktor na bumaba sa kanto.",
+      "background": "night-street",
+      "camera": "pan-left",
+      "phoneOverlay": {
+        "type": "messenger",
+        "contactName": "Jomar (Konduktor)",
+        "messages": [
+          {
+            "sender": "them",
+            "text": "Pre, huwag kang lilingon sa salamin."
+          },
+          {
+            "sender": "them",
+            "text": "Wala kang sakay pag-alis mo kanina."
+          }
+        ],
+        "showSeen": true
+      }
+    },
+    {
+      "id": "twist-reveal",
+      "durationSec": 6.41,
+      "narration": "Pagtingin ko sa rearview mirror... nakaupo na siya sa tabi ko, nakangiti, at bumulong: Bayad po.",
+      "background": "dark-forest",
+      "camera": "shake",
+      "actors": [
+        {
+          "characterId": "carlo",
+          "position": "left",
+          "expression": "shocked",
+          "pose": "idle"
+        },
+        {
+          "characterId": "stranger",
+          "position": "right",
+          "expression": "grit",
+          "pose": "point",
+          "speaking": true,
+          "dialogueText": "Bayad po.",
+          "dialogueStartRatio": 0.72,
+          "dialogueEndRatio": 0.96,
+          "flipX": true
+        }
+      ],
+      "kineticOverlay": {
+        "stampText": "BAYAD PO"
+      }
+    }
+  ]
+}
