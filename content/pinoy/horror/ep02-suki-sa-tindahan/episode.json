@@ -4,7 +4,7 @@
   "language": "pinoy",
   "genre": "horror",
   "fps": 30,
-  "voice": "fil-PH-AngeloNeural",
+  "voice": "cris_narrator_v1",
   "voiceRate": "-5%",
   "audioFile": "audio/ep02-suki-sa-tindahan.mp3",
   "bgmFile": "horror-drone",
@@ -86,14 +86,25 @@
       "durationSec": 6.83,
       "narration": "Tuwing alas-tres ng madaling araw, may lalaking kumakatok para bumili ng isang puting kandila.",
       "background": "clock-3am",
-      "camera": "zoom-in",
-      "shot": "insert",
+      "camera": "static",
+      "shotCuts": [
+        {
+          "startRatio": 0.0,
+          "shot": "wide",
+          "drift": "push-in"
+        },
+        {
+          "startRatio": 0.52,
+          "shot": "insert",
+          "drift": "push-in"
+        }
+      ],
       "ambientSfx": "clock-tick",
       "ambientVolume": 0.28,
       "sfx": [
         {
           "file": "door-knock",
-          "delaySec": 2.2,
+          "delaySec": 2.95,
           "volume": 0.54
         }
       ]
@@ -119,10 +130,15 @@
           "drift": "push-in"
         },
         {
-          "startRatio": 0.52,
+          "startRatio": 0.44,
           "shot": "closeup",
           "focusActor": "nena",
           "drift": "push-in"
+        },
+        {
+          "startRatio": 0.71,
+          "shot": "wide",
+          "drift": "pull-out"
         }
       ],
       "sfx": [

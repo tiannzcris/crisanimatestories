@@ -29,7 +29,13 @@ def find_ffmpeg() -> str:
     raise RuntimeError("FFmpeg not found.")
 
 
-def save_wav_as_mp3(samples: list[float], out_mp3: Path, af_filter: str | None = None):
+def save_wav_as_mp3(
+    samples: list[float],
+    out_mp3: Path,
+    af_filter: str | None = None,
+    loop_duration: float | None = None,
+    loop_fade: float = 0.05,
+):
     out_mp3.parent.mkdir(parents=True, exist_ok=True)
     tmp_wav = out_mp3.with_suffix(".tmp.wav")
 
@@ -47,9 +53,22 @@ def save_wav_as_mp3(samples: list[float], out_mp3: Path, af_filter: str | None =
         wf.writeframes(bytes(frames))
 
     ffmpeg = find_ffmpeg()
-    cmd = [ffmpeg, "-y", "-i", str(tmp_wav)]
+    filters: list[str] = []
     if af_filter:
-        cmd += ["-af", af_filter]
+        filters.append(af_filter)
+    if loop_duration is not None:
+        fade_out_start = max(0.0, loop_duration - loop_fade)
+        filters.append(
+            f"atrim=0:{loop_duration:.4f},asetpts=PTS-STARTPTS,"
+            f"afade=t=in:st=0:d={loop_fade:.4f},"
+            f"afade=t=out:st={fade_out_start:.4f}:d={loop_fade:.4f}"
+        )
+
+    cmd = [ffmpeg, "-y", "-i", str(tmp_wav)]
+    if filters:
+        cmd += ["-af", ",".join(filters)]
+    if loop_duration is not None:
+        cmd += ["-t", f"{loop_duration:.4f}"]
     cmd += ["-b:a", "160k", str(out_mp3)]
     subprocess.run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=True)
     tmp_wav.unlink(missing_ok=True)
@@ -99,7 +118,8 @@ def gen_clock_tick(duration: float = 4.0) -> list[float]:
     n = int(SAMPLE_RATE * duration)
     out = [0.0] * n
     for beat in range(int(duration)):
-        start = int(beat * SAMPLE_RATE)
+        # Offset by +0.06s so Beat 0 clears the 0.04s loop-seam fade-in while keeping exact 1.0s spacing
+        start = int((beat + 0.06) * SAMPLE_RATE)
         freq = 1650 if beat % 2 == 0 else 1280
         for j in range(int(SAMPLE_RATE * 0.07)):
             if start + j < n:
@@ -319,10 +339,28 @@ def main():
     bgm_dir = ROOT / "public" / "audio" / "bgm"
     print("Generating copyright-free SFX & BGM sound pack...")
 
-    save_wav_as_mp3(gen_rain_loop(), sfx_dir / "rain-loop.mp3", "lowpass=f=4200,highpass=f=220")
+    save_wav_as_mp3(
+        gen_rain_loop(),
+        sfx_dir / "rain-loop.mp3",
+        "lowpass=f=4200,highpass=f=220",
+        loop_duration=8.0,
+        loop_fade=0.08,
+    )
     save_wav_as_mp3(gen_thunder_boom(), sfx_dir / "thunder-boom.mp3", "lowpass=f=1800,aecho=0.8:0.7:120:0.4")
-    save_wav_as_mp3(gen_clock_tick(), sfx_dir / "clock-tick.mp3", "aecho=0.8:0.6:90:0.35")
-    save_wav_as_mp3(gen_heartbeat(), sfx_dir / "heartbeat.mp3", "lowpass=f=280")
+    save_wav_as_mp3(
+        gen_clock_tick(),
+        sfx_dir / "clock-tick.mp3",
+        "aecho=0.8:0.6:90:0.35",
+        loop_duration=4.0,
+        loop_fade=0.04,
+    )
+    save_wav_as_mp3(
+        gen_heartbeat(),
+        sfx_dir / "heartbeat.mp3",
+        "lowpass=f=280",
+        loop_duration=2.4,
+        loop_fade=0.04,
+    )
     save_wav_as_mp3(gen_whoosh(), sfx_dir / "whoosh.mp3")
     save_wav_as_mp3(gen_pop(), sfx_dir / "pop.mp3")
     save_wav_as_mp3(gen_ping(), sfx_dir / "ping.mp3", "aecho=0.8:0.5:60:0.25")
@@ -331,10 +369,34 @@ def main():
     save_wav_as_mp3(gen_gasp_sting(), sfx_dir / "gasp-sting.mp3", "highpass=f=320,aecho=0.8:0.7:130:0.45")
     save_wav_as_mp3(gen_duck_quack(), sfx_dir / "duck-quack.mp3", "bandpass=f=950:width_type=h:w=900")
 
-    save_wav_as_mp3(gen_horror_drone(), bgm_dir / "horror-drone.mp3", "lowpass=f=900,aecho=0.8:0.8:220:0.45")
-    save_wav_as_mp3(gen_drama_warm(), bgm_dir / "drama-warm.mp3", "lowpass=f=2200,aecho=0.8:0.7:160:0.35")
-    save_wav_as_mp3(gen_comedy_upbeat(), bgm_dir / "comedy-upbeat.mp3", "lowpass=f=3200")
-    save_wav_as_mp3(gen_doc_pulse(), bgm_dir / "doc-pulse.mp3", "lowpass=f=1800,aecho=0.8:0.6:110:0.3")
+    save_wav_as_mp3(
+        gen_horror_drone(),
+        bgm_dir / "horror-drone.mp3",
+        "lowpass=f=900,aecho=0.8:0.8:220:0.45",
+        loop_duration=16.0,
+        loop_fade=0.12,
+    )
+    save_wav_as_mp3(
+        gen_drama_warm(),
+        bgm_dir / "drama-warm.mp3",
+        "lowpass=f=2200,aecho=0.8:0.7:160:0.35",
+        loop_duration=16.0,
+        loop_fade=0.12,
+    )
+    save_wav_as_mp3(
+        gen_comedy_upbeat(),
+        bgm_dir / "comedy-upbeat.mp3",
+        "lowpass=f=3200",
+        loop_duration=8.0,
+        loop_fade=0.04,
+    )
+    save_wav_as_mp3(
+        gen_doc_pulse(),
+        bgm_dir / "doc-pulse.mp3",
+        "lowpass=f=1800,aecho=0.8:0.6:110:0.3",
+        loop_duration=8.0,
+        loop_fade=0.08,
+    )
 
     print("\nAll 15 copyright-free SFX & BGM assets generated cleanly!")
 

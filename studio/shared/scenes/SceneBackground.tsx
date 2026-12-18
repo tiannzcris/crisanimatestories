@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import {
   BackgroundId,
   CameraMotion,
@@ -124,6 +124,8 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
   durationInFrames,
 }) => {
   const frame = useCurrentFrame();
+  const { width, height } = useVideoConfig();
+  const isVertical = height > width;
   const theme = GENRE_THEMES[genre];
   const progress = Math.min(1, frame / Math.max(1, durationInFrames));
 
@@ -442,6 +444,47 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
       case "clock-3am": {
         const swing = Math.sin(frame * 0.14) * 18;
         const secAngle = frame * 6;
+        if (!isVertical) {
+          return (
+            <AbsoluteFill style={{ backgroundColor: "#1E162B" }}>
+              <svg width="100%" height="100%" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+                {/* Subtle vertical striped horror wallpaper */}
+                {Array.from({ length: 28 }).map((_, i) => (
+                  <rect key={i} x={i * 72} y="0" width="34" height="1080" fill="#271D38" opacity="0.65" />
+                ))}
+                {/* Subtle wall wainscoting */}
+                <rect x="0" y="920" width="1920" height="160" fill="#171024" />
+                <line x1="0" y1="920" x2="1920" y2="920" stroke="#312447" strokeWidth="6" />
+                {/* Pendulum */}
+                <g transform={`translate(960, 500) rotate(${swing})`}>
+                  <line x1="0" y1="0" x2="0" y2="285" stroke="#4C1D95" strokeWidth="10" />
+                  <circle cx="0" cy="295" r="38" fill="#D97706" stroke="#1E1B2E" strokeWidth="6" />
+                </g>
+                {/* 3:00 AM Wall Clock */}
+                <circle cx="960" cy="390" r="210" fill="#78350F" stroke="#1E1B2E" strokeWidth="12" />
+                <circle cx="960" cy="390" r="186" fill="#FEFCE8" stroke="#1E1B2E" strokeWidth="8" />
+                {[12, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map((n, i) => {
+                  const ang = ((i * 30 - 90) * Math.PI) / 180;
+                  const nx = 960 + Math.cos(ang) * 146;
+                  const ny = 390 + Math.sin(ang) * 146 + 13;
+                  return (
+                    <text key={n} x={nx} y={ny} textAnchor="middle" fontSize="36" fontWeight="900" fill="#1E1B2E" fontFamily="sans-serif">
+                      {n}
+                    </text>
+                  );
+                })}
+                {/* Hour hand pointing at 3, Minute hand at 12 */}
+                <line x1="960" y1="390" x2="1058" y2="390" stroke="#1E1B2E" strokeWidth="15" strokeLinecap="round" />
+                <line x1="960" y1="390" x2="960" y2="256" stroke="#1E1B2E" strokeWidth="11" strokeLinecap="round" />
+                {/* Sweeping Red Second Hand */}
+                <g transform={`translate(960, 390) rotate(${secAngle})`}>
+                  <line x1="0" y1="26" x2="0" y2="-158" stroke="#DC2626" strokeWidth="6" strokeLinecap="round" />
+                </g>
+                <circle cx="960" cy="390" r="16" fill="#DC2626" stroke="#1E1B2E" strokeWidth="5" />
+              </svg>
+            </AbsoluteFill>
+          );
+        }
         return (
           <AbsoluteFill style={{ backgroundColor: "#1E162B" }}>
             <svg width="100%" height="100%" viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
@@ -482,6 +525,49 @@ export const SceneBackground: React.FC<SceneBackgroundProps> = ({
 
       case "bedroom-candle": {
         const flicker = Math.sin(frame * 0.65) * 4;
+        if (!isVertical) {
+          return (
+            <AbsoluteFill
+              style={{
+                background: "linear-gradient(180deg, #0D1626 0%, #162238 60%, #090F1A 100%)",
+              }}
+            >
+              <svg width="100%" height="100%" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+                {/* Rainy night window (left wall) */}
+                <rect x="140" y="170" width="260" height="270" rx="8" fill="#1E293B" stroke="#451A03" strokeWidth="14" />
+                <line x1="205" y1="200" x2="187" y2="265" stroke="#94A3B8" strokeWidth="3" opacity="0.45" strokeLinecap="round" />
+                <line x1="335" y1="215" x2="317" y2="280" stroke="#94A3B8" strokeWidth="3" opacity="0.45" strokeLinecap="round" />
+                <line x1="245" y1="320" x2="227" y2="385" stroke="#94A3B8" strokeWidth="3" opacity="0.45" strokeLinecap="round" />
+                <line x1="270" y1="170" x2="270" y2="440" stroke="#451A03" strokeWidth="10" />
+                <line x1="140" y1="305" x2="400" y2="305" stroke="#451A03" strokeWidth="10" />
+                {/* Wooden Cross on bedroom wall (center wall, Pinoy horror detail!) */}
+                <rect x="942" y="185" width="36" height="175" rx="4" fill="#78350F" stroke="#1C1917" strokeWidth="6" />
+                <rect x="890" y="228" width="140" height="32" rx="4" fill="#78350F" stroke="#1C1917" strokeWidth="6" />
+                {/* Bedroom floor strip */}
+                <rect x="0" y="880" width="1920" height="200" fill="#090F1A" />
+                {/* Wooden Headboard */}
+                <rect x="440" y="490" width="640" height="290" rx="22" fill="#78350F" stroke="#1C1917" strokeWidth="10" />
+                {/* Pillow */}
+                <rect x="530" y="570" width="460" height="125" rx="40" fill="#E2E8F0" stroke="#1C1917" strokeWidth="8" />
+                {/* Pink Polka-dot Blanket */}
+                <rect x="425" y="665" width="670" height="415" rx="24" fill="#BE185D" stroke="#1C1917" strokeWidth="10" />
+                {[530, 680, 840, 990].map((bx, i) => (
+                  <circle key={bx} cx={bx} cy={780 + (i % 2) * 95} r="16" fill="#F9A8D4" opacity="0.65" />
+                ))}
+                {/* Bedside Table & Flickering White Candle */}
+                <rect x="1495" y="750" width="210" height="330" rx="10" fill="#5C3A21" stroke="#1C1917" strokeWidth="8" />
+                <circle cx="1600" cy="605" r={145 + flicker * 4} fill="#FDE047" opacity="0.22" />
+                <rect x="1580" y="645" width="40" height="108" rx="8" fill="#F8FAFC" stroke="#1C1917" strokeWidth="6" />
+                <path
+                  d={`M1600 ${565 + flicker} Q1630 615, 1600 643 Q1570 615, 1600 ${565 + flicker}`}
+                  fill="#F59E0B"
+                  stroke="#FEF08A"
+                  strokeWidth="5"
+                />
+              </svg>
+            </AbsoluteFill>
+          );
+        }
         return (
           <AbsoluteFill
             style={{

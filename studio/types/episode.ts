@@ -56,6 +56,10 @@ export interface ShotCut {
   focusActor?: string;
   /** Optional smooth camera drift during this cut */
   drift?: "push-in" | "pull-out" | "static";
+  /** Transition style from previous cut (default: "smooth") */
+  transition?: "smooth" | "cut";
+  /** Smooth transition duration in frames (default: 10) */
+  transitionFrames?: number;
 }
 
 export interface SfxCue {
