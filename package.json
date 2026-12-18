@@ -4,6 +4,7 @@
   "description": "Free-first multi-genre Pinoy & English animated storytelling studio (16:9 YouTube + 9:16 Reels/Shorts)",
   "private": true,
   "scripts": {
+    "setup": "python setup.py",
     "studio": "npx remotion studio studio/index.ts",
     "render": "npx remotion render studio/index.ts",
     "typecheck": "npx tsc --noEmit"
