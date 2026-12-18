@@ -1,0 +1,16 @@
+# Hermes Agent config template for Cris Animate Stories via OmniRoute
+# Copy this to: C:\Users\<your-user>\.hermes\config.yaml (or merge into your existing Hermes config)
+
+model:
+  provider: openai
+  base_url: "http://localhost:20128/v1"
+  api_key: "omniroute-local-key"
+  # Use OmniRoute's auto-routing alias or your free-model combo name from the OmniRoute dashboard
+  default: "auto"
+
+agent:
+  system_prompt_files:
+    - "C:/crisanimatestories/GEMINI.md"
+    - "C:/crisanimatestories/memory/STUDIO_MEMORY.md"
+  max_turns: 30
+  confirm_destructive: true

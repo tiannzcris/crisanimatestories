@@ -35,9 +35,10 @@ This studio produces high-retention animated storytelling videos for **both 16:9
 - **Audio Storytelling (50% of Impact):** Every episode MUST include genre-matched `bgmFile` (`horror-drone`, `drama-warm`, `comedy-upbeat`, `doc-pulse`) + timed micro-SFX cues per scene (`rain-loop`, `thunder-boom`, `clock-tick`, `heartbeat`, `door-knock`, `gasp-sting`, `boom-impact`, `whoosh`, `pop`, `ping`, `duck-quack`) from `public/audio/`.
 - **High-Retention Story Craft:** Open with a 0–5s counter-intuitive/curiosity hook → build escalation & antagonist/chismis tension → deliver a surprising twist (plus real-world insight where fitting) → land a memorable emotional or funny callback payoff.
 
-## 3. Free-First Cost & Quota Policy
-- Prefer **free-tier APIs & local scripts** for routine per-episode tasks (`pipeline/llm_router.py` using Groq → Gemini Free → OpenRouter `:free`, `edge-tts`, Groq Whisper, FFmpeg, Remotion).
-- Reserve paid/primary AI agent sessions for architecture, building new Remotion components, creative direction, and debugging.
+## 3. Tiered Free-to-Optional-Subscription Policy (Quota Saver)
+- **Tier 1 (Optional Paid Subscriptions):** Antigravity, Claude Code, Codex — reserve for heavy Remotion animation coding, architecture upgrades, and visual QA.
+- **Tier 2 (Free Auto-Failover Gateway):** **OmniRoute** (`http://localhost:20128/v1`) pooling free-tier providers (**Groq**, **Google AI Studio / Gemini Free**, **NVIDIA NIM**, **OpenRouter `:free`**) via `pipeline/llm_router.py` (auto-switches if any free provider hits rate limits!).
+- **Tier 3 (Free Backup Agent + Virtual Studio Team):** **Hermes Agent** (`configs/hermes-omniroute/hermes_config.yaml`) + **`pipeline/studio_team.py`** (4-agent live team chat: Producer → Scriptwriter → Cinematography Director → QA Builder, with optional Human-in-the-Loop checkpoints).
 
 ## 4. Long-Term Memory Rules (How to Read & Update Memory)
 - **Studio-wide updates** (new reusable components, voice clone status, channel branding, workflow tweaks): update `memory/STUDIO_MEMORY.md`.
@@ -45,7 +46,9 @@ This studio produces high-retention animated storytelling videos for **both 16:9
 - **After completing an episode**: append a short entry to the corresponding `memory/genres/<genre>.md` (Episode ID, Title, Hook, Twist, Characters, Notes/Learnings).
 
 ## 5. Key Commands
-- Preview Studio: `npm run studio`
-- Generate Storyboard JSON via Free LLM Router: `python pipeline/story_generator.py --lang pinoy --genre horror --topic "..."`
+- Preview Studio: `npm.cmd run studio`
+- Check Free Providers & OmniRoute Status: `python pipeline/llm_router.py --status`
+- Run 4-Agent Virtual Studio Team (with optional checkpoints): `python pipeline/studio_team.py --lang pinoy --genre horror --topic "..."`
+- Generate Storyboard JSON directly (single-shot): `python pipeline/story_generator.py --lang pinoy --genre horror --topic "..."`
 - Research Story Ideas Online: `python pipeline/story_finder.py --query "pinoy urban legends"`
 - Full Episode Build (Voice + Captions + Audio Mix + Render 16:9 & 9:16): `python pipeline/build_episode.py --episode content/pinoy/horror/ep01-huling-biyahe`
