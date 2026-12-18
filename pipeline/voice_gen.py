@@ -34,8 +34,9 @@ GEMINI_TTS_MODEL = os.getenv("GEMINI_TTS_MODEL", "gemini-2.5-flash-preview-tts")
 GENRE_ACTING_STYLE = {
     ("pinoy", "horror"): (
         "Charon",
-        "Speak in natural native Filipino Tagalog as a calm, eerie, suspenseful horror storyteller. "
-        "Keep every Tagalog syllable stress authentic and clear, with subtle dread and natural pauses. "
+        "Speak in natural native Filipino Tagalog as an engaging, eerie, suspenseful short-form horror storyteller "
+        "(like viral Pinoy Reels/TikTok horror). Keep every Tagalog syllable stress authentic and clear, with crisp "
+        "steady pacing (not overly slow and no long dead-air pauses over 0.5 seconds). "
         "Read ONLY the exact text below without adding extra words:",
     ),
     ("pinoy", "pinoy-drama"): (

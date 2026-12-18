@@ -31,7 +31,7 @@
   "scenes": [
     {
       "id": "hook-rain-store",
-      "durationSec": 5.64,
+      "durationSec": 4.91,
       "narration": "Paano kung ang suki mo sa tindahan ay matagal nang patay?",
       "background": "sari-sari-store",
       "storeName": "ALING NENA STORE",
@@ -83,7 +83,7 @@
     },
     {
       "id": "clock-3am",
-      "durationSec": 7.86,
+      "durationSec": 6.83,
       "narration": "Tuwing alas-tres ng madaling araw, may lalaking kumakatok para bumili ng isang puting kandila.",
       "background": "clock-3am",
       "camera": "zoom-in",
@@ -100,7 +100,7 @@
     },
     {
       "id": "cctv-reveal",
-      "durationSec": 11.1,
+      "durationSec": 8.25,
       "narration": "Kinabukasan, pinanood niya ang CCTV. Nanlamig ang buong katawan niya — wala siyang kausap sa labas.",
       "background": "sari-sari-store",
       "storeName": "ALING NENA STORE",
@@ -150,7 +150,7 @@
     },
     {
       "id": "bedroom-whisper",
-      "durationSec": 15.81,
+      "durationSec": 10.22,
       "narration": "Kinagabihan, hindi na siya kumatok sa tindahan. Sa loob na ng kwarto may bumulong: Pabili po ulit.",
       "background": "bedroom-candle",
       "camera": "static",
@@ -168,7 +168,7 @@
           "drift": "push-in"
         },
         {
-          "startRatio": 0.7,
+          "startRatio": 0.8,
           "shot": "extreme-closeup",
           "focusActor": "suki",
           "drift": "push-in"
@@ -179,12 +179,12 @@
       "sfx": [
         {
           "file": "gasp-sting",
-          "delaySec": 5.4,
+          "delaySec": 8.3,
           "volume": 0.45
         },
         {
           "file": "boom-impact",
-          "delaySec": 5.5,
+          "delaySec": 8.75,
           "volume": 0.52
         }
       ],
@@ -204,8 +204,8 @@
           "pose": "idle",
           "speaking": true,
           "dialogueText": "Pabili po ulit.",
-          "dialogueStartRatio": 0.72,
-          "dialogueEndRatio": 0.96,
+          "dialogueStartRatio": 0.86,
+          "dialogueEndRatio": 0.97,
           "scale": 1.15
         }
       ]
@@ -214,298 +214,293 @@
   "captions": [
     {
       "text": "Paano",
-      "startSec": 0.2,
-      "endSec": 0.52
+      "startSec": 0.0,
+      "endSec": 0.36
     },
     {
       "text": "kung",
-      "startSec": 0.52,
-      "endSec": 0.68
+      "startSec": 0.36,
+      "endSec": 0.66
     },
     {
       "text": "ang",
-      "startSec": 0.68,
-      "endSec": 0.86
+      "startSec": 0.66,
+      "endSec": 1.3
     },
     {
       "text": "suki",
-      "startSec": 0.86,
-      "endSec": 1.12
+      "startSec": 1.3,
+      "endSec": 1.72
     },
     {
       "text": "mo",
-      "startSec": 1.12,
-      "endSec": 1.26
+      "startSec": 1.72,
+      "endSec": 1.88
     },
     {
       "text": "sa",
-      "startSec": 1.26,
-      "endSec": 1.38
+      "startSec": 1.88,
+      "endSec": 2.04
     },
     {
       "text": "tindahan",
-      "startSec": 1.38,
-      "endSec": 1.82
+      "startSec": 2.04,
+      "endSec": 2.6
     },
     {
       "text": "ay",
-      "startSec": 1.82,
-      "endSec": 2.06
+      "startSec": 2.6,
+      "endSec": 3.5
     },
     {
       "text": "matagal",
-      "startSec": 2.06,
-      "endSec": 2.48
+      "startSec": 3.5,
+      "endSec": 3.96
     },
     {
       "text": "ng",
-      "startSec": 2.48,
-      "endSec": 2.62
+      "startSec": 3.96,
+      "endSec": 4.12
     },
     {
       "text": "patay?",
-      "startSec": 2.62,
-      "endSec": 3.18
+      "startSec": 4.12,
+      "endSec": 4.66
     },
     {
       "text": "Tuwing",
-      "startSec": 4.48,
-      "endSec": 4.74
+      "startSec": 4.84,
+      "endSec": 5.2
     },
     {
       "text": "alas",
-      "startSec": 4.74,
-      "endSec": 5.08
+      "startSec": 5.2,
+      "endSec": 5.6
     },
     {
       "text": "tres",
-      "startSec": 5.08,
-      "endSec": 5.22
+      "startSec": 5.6,
+      "endSec": 5.8
     },
     {
       "text": "ng",
-      "startSec": 5.22,
-      "endSec": 5.4
+      "startSec": 5.8,
+      "endSec": 6.02
     },
     {
       "text": "madaling",
-      "startSec": 5.4,
-      "endSec": 5.76
+      "startSec": 6.02,
+      "endSec": 6.42
     },
     {
       "text": "araw,",
-      "startSec": 5.76,
-      "endSec": 6.38
+      "startSec": 6.42,
+      "endSec": 7.54
     },
     {
       "text": "may",
-      "startSec": 6.38,
-      "endSec": 6.46
+      "startSec": 7.54,
+      "endSec": 7.64
     },
     {
       "text": "lalaking",
-      "startSec": 6.46,
-      "endSec": 6.9
+      "startSec": 7.64,
+      "endSec": 8.1
     },
     {
       "text": "kumakatok",
-      "startSec": 6.9,
-      "endSec": 7.48
+      "startSec": 8.1,
+      "endSec": 8.78
     },
     {
       "text": "para",
-      "startSec": 7.48,
-      "endSec": 7.72
+      "startSec": 8.78,
+      "endSec": 9.24
     },
     {
       "text": "bumili",
-      "startSec": 7.72,
-      "endSec": 8.12
+      "startSec": 9.24,
+      "endSec": 9.66
     },
     {
       "text": "ng",
-      "startSec": 8.12,
-      "endSec": 8.28
+      "startSec": 9.66,
+      "endSec": 10.14
     },
     {
       "text": "isang",
-      "startSec": 8.28,
-      "endSec": 8.6
+      "startSec": 10.14,
+      "endSec": 10.48
     },
     {
       "text": "puting",
-      "startSec": 8.6,
-      "endSec": 8.92
+      "startSec": 10.48,
+      "endSec": 10.84
     },
     {
       "text": "kandila.",
-      "startSec": 8.92,
-      "endSec": 9.74
+      "startSec": 10.84,
+      "endSec": 11.54
     },
     {
       "text": "Kinabukasan,",
-      "startSec": 10.88,
-      "endSec": 11.86
+      "startSec": 11.68,
+      "endSec": 13.26
     },
     {
       "text": "pinanood",
-      "startSec": 11.86,
-      "endSec": 12.24
+      "startSec": 13.26,
+      "endSec": 13.62
     },
     {
       "text": "niya",
-      "startSec": 12.24,
-      "endSec": 12.42
+      "startSec": 13.62,
+      "endSec": 13.84
     },
     {
       "text": "ang",
-      "startSec": 12.42,
-      "endSec": 12.56
+      "startSec": 13.84,
+      "endSec": 14.02
     },
     {
-      "text": "sise.",
-      "startSec": 12.56,
-      "endSec": 13.18
+      "text": "CCTV.",
+      "startSec": 14.02,
+      "endSec": 14.96
     },
     {
       "text": "Nanlamig",
-      "startSec": 14.08,
-      "endSec": 14.54
+      "startSec": 15.42,
+      "endSec": 16.0
     },
     {
       "text": "ang",
-      "startSec": 14.54,
-      "endSec": 14.68
+      "startSec": 16.0,
+      "endSec": 16.22
     },
     {
       "text": "buong",
-      "startSec": 14.68,
-      "endSec": 14.9
+      "startSec": 16.22,
+      "endSec": 16.52
     },
     {
       "text": "katawan",
-      "startSec": 14.9,
-      "endSec": 15.3
+      "startSec": 16.52,
+      "endSec": 16.92
     },
     {
-      "text": "niya,",
-      "startSec": 15.3,
-      "endSec": 15.72
+      "text": "niya.",
+      "startSec": 16.92,
+      "endSec": 17.6
     },
     {
-      "text": "wala",
-      "startSec": 15.72,
-      "endSec": 15.9
+      "text": "Wala",
+      "startSec": 17.62,
+      "endSec": 18.08
     },
     {
       "text": "siyang",
-      "startSec": 15.9,
-      "endSec": 16.1
+      "startSec": 18.08,
+      "endSec": 18.38
     },
     {
       "text": "kausap",
-      "startSec": 16.1,
-      "endSec": 16.56
+      "startSec": 18.38,
+      "endSec": 18.94
     },
     {
       "text": "sa",
-      "startSec": 16.56,
-      "endSec": 16.7
+      "startSec": 18.94,
+      "endSec": 19.24
     },
     {
       "text": "labas.",
-      "startSec": 16.7,
-      "endSec": 17.34
+      "startSec": 19.24,
+      "endSec": 20.0
     },
     {
       "text": "Kinagabihan,",
-      "startSec": 18.68,
-      "endSec": 19.7
+      "startSec": 20.22,
+      "endSec": 22.02
     },
     {
       "text": "hindi",
-      "startSec": 19.7,
-      "endSec": 19.8
+      "startSec": 22.02,
+      "endSec": 22.36
     },
     {
       "text": "na",
-      "startSec": 19.8,
-      "endSec": 19.96
+      "startSec": 22.36,
+      "endSec": 22.54
     },
     {
       "text": "siya",
-      "startSec": 19.96,
-      "endSec": 20.12
+      "startSec": 22.54,
+      "endSec": 22.74
     },
     {
       "text": "kumatok",
-      "startSec": 20.12,
-      "endSec": 20.5
+      "startSec": 22.74,
+      "endSec": 23.34
     },
     {
       "text": "sa",
-      "startSec": 20.5,
-      "endSec": 20.62
+      "startSec": 23.34,
+      "endSec": 23.5
     },
     {
       "text": "tindahan.",
-      "startSec": 20.62,
-      "endSec": 21.12
+      "startSec": 23.5,
+      "endSec": 24.2
     },
     {
       "text": "Sa",
-      "startSec": 22.24,
-      "endSec": 22.44
+      "startSec": 25.0,
+      "endSec": 25.2
     },
     {
       "text": "loob",
-      "startSec": 22.44,
-      "endSec": 22.64
+      "startSec": 25.2,
+      "endSec": 25.48
     },
     {
       "text": "na",
-      "startSec": 22.64,
-      "endSec": 22.76
+      "startSec": 25.48,
+      "endSec": 25.66
     },
     {
       "text": "ng",
-      "startSec": 22.76,
-      "endSec": 22.9
+      "startSec": 25.66,
+      "endSec": 25.82
     },
     {
-      "text": "kwarto",
-      "startSec": 22.9,
-      "endSec": 23.28
+      "text": "kwarto,",
+      "startSec": 25.82,
+      "endSec": 26.34
     },
     {
       "text": "may",
-      "startSec": 23.28,
-      "endSec": 23.46
+      "startSec": 26.34,
+      "endSec": 27.4
     },
     {
-      "text": "bumulo,",
-      "startSec": 23.46,
-      "endSec": 24.22
+      "text": "bumulong.",
+      "startSec": 27.4,
+      "endSec": 28.08
     },
     {
-      "text": "pabili",
-      "startSec": 24.22,
-      "endSec": 24.52
+      "text": "Pabili",
+      "startSec": 28.88,
+      "endSec": 29.22
     },
     {
       "text": "po",
-      "startSec": 24.52,
-      "endSec": 24.72
+      "startSec": 29.22,
+      "endSec": 29.42
     },
     {
-      "text": "ulit.",
-      "startSec": 24.72,
-      "endSec": 25.24
-    },
-    {
-      "text": "Eh?",
-      "startSec": 26.02,
-      "endSec": 26.8
+      "text": "ulit",
+      "startSec": 29.42,
+      "endSec": 29.84
     }
   ]
 }
